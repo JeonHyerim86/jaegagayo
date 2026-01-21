@@ -1,0 +1,9 @@
+[submodule "homecare_BE"]
+	path = homecare_BE
+	url = https://github.com/jaegagayo/homecare_BE.git
+[submodule "homecare_infra"]
+	path = homecare_infra
+	url = https://github.com/jaegagayo/homecare_infra.git
+[submodule "homecare_matching"]
+	path = homecare_matching
+	url = https://github.com/jaegagayo/homecare_matching.git
